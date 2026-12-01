@@ -118,7 +118,8 @@ Create a folder here, for example mine is `P4_CoenUniqueHair` and inside this fo
                 "GauntletIndex": 255,
                 "Mesh": "/Game/_Dawnwalker/Characters/Padme/Commoner_B/CA_HMFACE_Custom_Commoner_Haircuts_B.CA_HMFACE_Custom_Commoner_Haircuts_B",
                 "OverrideMaterials": [
-                    "/Game/_Dawnwalker/Characters/Padme/Commoner_B/Material/MI_HMFACE_Custom_Commoner_Haircuts_B.MI_HMFACE_Custom_Commoner_Haircuts_B" // <-- if you want a different hair colour swap this to one from below. Requires zzz_P4_UniqueColours pak mod in your ~mods folder
+                    "/Game/_Dawnwalker/Characters/Padme/Commoner_B/Material/MI_HMFACE_Custom_Commoner_Haircuts_B.MI_HMFACE_Custom_Commoner_Haircuts_B" // 
+<-- if you want a different hair colour swap this to one from below. Requires zzz_P4_UniqueColours pak mod in your ~mods folder
                 ]
             }
         }
