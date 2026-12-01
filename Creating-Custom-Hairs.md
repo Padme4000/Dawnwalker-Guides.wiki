@@ -67,7 +67,7 @@ Now copy that whole path so when we go into the Name Map tab you can just paste 
 
 Scroll in the Name Map tab until you find the same old path and paste over it with our new path. Also replace the SK name too. So in this example `SK_HMFACE_Ambrus_Haircuts_A` becomes `SK_HMFACE_P4_CH_01` like we did for our file renames.
 
-### If you are making a copy of the Material (MI) too
+## If you are making a copy of the Material (MI) too
 
 In the Name Map tab, for the path `/Game/_Dawnwalker/Characters/Humans/Hair/Haircuts/HMFACE_Ambrus_Haircuts_A/Materials/MI_HMA_Ambrus_Hair`
 
@@ -89,9 +89,9 @@ In both the General Information tab and Name Map tab.
 
 And `MI_HMA_Ambrus_Hair` to `MI_HMA_P4_CH_01`in the Name Map tab.
 
-**WIP tutorial will likely add images as well for reference**
+_**WIP tutorial will likely add images as well for reference**_
 
-### If you are making a copy of the Textures
+## If you are making a copy of the Textures
 
 There is a benefit to not editing the textures, in that other mods that create hair colours based around vanilla materials will work for your hairs too. Though I will be sharing the values I use in my mod so if you want the same colours for custom textures you can.
 
