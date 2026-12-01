@@ -76,8 +76,8 @@ The hairs are set up as human and vampire, so you can have a different hair for 
 
 1. Open `HairChoice_Coen_Human.json` in the dataasset folder with a text editor (Notepad, Notepad++ or VS Code).
 2. Use find and replace (**Ctrl+H**) to change HMFACE_Coen_Haircuts_A to the Human ID of the hair you want from the table below.
-   **Make sure you use Replace All and not Replace,** as it appears more than a couple times in the files.
-  - image example is in Visual Studio. type the existing RowName in this instance "HMFACE_Coen_Haircuts_A" into the top box. in the second box copy the name from the table below. Then hit the replace all button, highlighted with a red box in the image below.
+   **Make sure you use Replace All and not Replace just one,** as it appears more than a couple times in the files.
+  - image example is in Visual Studio. type the existing `RowName` in this instance `HMFACE_Coen_Haircuts_A` into the top box. in the second box copy the name from the table below. Then hit the replace all button, highlighted with a red box in the image below.
 <img width="1392" alt="2026-12-01_20h47_39" src="https://github.com/user-attachments/assets/4df43694-98a3-4b34-99a0-b9364ac7b0d6" />
 
 3. Do the same in `HairChoice_Coen_Vampire.json`, changing HMFACE_Vampire_Coen_Haircuts_A to the Vampire ID you want.
@@ -207,9 +207,9 @@ This is what the human entry looks like:
 1. If you haven't already, copy the `Dawnwalker` folder from `Custom Colours (for 3 and 4)` into your game directory (see step 3).
 2. The `4 Scalp and Eyebrow Colour` folder includes pre-made scalp and eyebrow colours for the human and vampire form of Coen. Grab the `MO_Coen_Human.json` and/or `MO_Coen_Vampire.json` of the colour you want, and paste them into:
 
-<img width="280" alt="2026-12-01_21h09_37" src="https://github.com/user-attachments/assets/0598cfe4-c74d-4e8f-97c2-2d7ebb1c48f1" />
-
    `Dawnwalker\Binaries\Win64\ue4ss\Mods\DawnSchema\mods\P4_CoenUniqueHair\dataasset`
+
+<img width="280" alt="2026-12-01_21h09_37" src="https://github.com/user-attachments/assets/0598cfe4-c74d-4e8f-97c2-2d7ebb1c48f1" />
 
 If you ever want to reset both scalp and eyebrows to default, delete the `MO_Coen_Human.json` and `MO_Coen_Vampire.json` from the **dataasset** folder in your game installation location if you want to reset it for both forms. If you want to reset it for one form, delete only the human or vampire `MO_Coen____.json`.
 
