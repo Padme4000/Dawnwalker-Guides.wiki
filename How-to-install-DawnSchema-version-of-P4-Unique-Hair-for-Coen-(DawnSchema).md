@@ -230,7 +230,7 @@ The caveat with the pre-made options is if you want a different eyebrow colour t
 
 4. Do this in both files, then save.
 
-**Colour names** (use the full name with the underscore, for example `Dark_Grey`, not just `Grey`). If replacing full colours. Use the below Colour Names column for that.
+**Colour names** (use the full name with the underscore, for example `Dark_Grey`, not just `Grey`). If replacing full colours. Use the Colour Names column in the below table for that.
 
 For replacing eyebrows replace the part after `/Game/_Dawnwalker/Characters/Padme/Coen/Material/HC/` with one of the Eyebrow paths in the table below.
   - for example replacing `Default/MI_HMA_Coen_Default_FacialHair.MI_HMA_Coen_Default_FacialHairto ` with `Ambrus/MI_HMA_Coen_Ambrus_FacialHair.MI_HMA_Coen_Ambrus_FacialHair` or reverse if you wanted Ambrus scalp but default eyebrows.
