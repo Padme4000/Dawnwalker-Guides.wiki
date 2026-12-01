@@ -211,7 +211,7 @@ This is what the human entry looks like:
 
    `Dawnwalker\Binaries\Win64\ue4ss\Mods\DawnSchema\mods\P4_CoenUniqueHair\dataasset`
 
-These give the scalp and eyebrows the same colour. If you want to go back to Coen's own colours, delete the `MO_Coen` file for that form.
+If you ever want to reset both scalp and eyebrows to default, delete the `MO_Coen_Human.json` and `MO_Coen_Vampire.json` from the **dataasset** folder in your game installation location if you want to reset it for both forms. If you want to reset it for one form, delete only the human or vampire `MO_Coen____.json`.
 
 ## Only Eyebrows or Different Colour Eyebrows to Scalp
 
@@ -255,7 +255,7 @@ For replacing eyebrows replace the part after `/Game/_Dawnwalker/Characters/Padm
 | Strawberry_Blonde | Strawberry_Blonde/MI_HMA_Coen_Strawberry_Blonde_FacialHair.MI_HMA_Coen_Strawberry_Blonde_FacialHair |
 | White | White/MI_HMA_Coen_White_FacialHair.MI_HMA_Coen_White_FacialHair |
 
-If you ever want to reset both scalp and eyebrows to default, delete the `MO_Coen_Human.json` and `MO_Coen_Vampire.json` from the **dataasset** folder in your game installation location.
+If you ever want to reset both scalp and eyebrows to default, delete the `MO_Coen_Human.json` and `MO_Coen_Vampire.json` from the **dataasset** folder in your game installation location if you want to reset it for both forms. If you want to reset it for one form, delete only the human or vampire `MO_Coen____.json`.
 
 ---
 
