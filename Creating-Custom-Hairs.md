@@ -89,11 +89,11 @@ In both the General Information tab and Name Map tab.
 
 And `MI_HMA_Ambrus_Hair` to `MI_HMA_P4_CH_01`in the Name Map tab.
 
+**WIP tutorial will likely add images as well for reference**
+
 ### If you are making a copy of the Textures
 
 There is a benefit to not editing the textures, in that other mods that create hair colours based around vanilla materials will work for your hairs too. Though I will be sharing the values I use in my mod so if you want the same colours for custom textures you can.
-
-
 
 # DT_Garments adding a new row
 
