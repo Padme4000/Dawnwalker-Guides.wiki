@@ -1,5 +1,7 @@
 **Contents**
 
+The mod can be found [here](https://www.nexusmods.com/thebloodofdawnwalker/mods/442).
+
 1. Installing the files
 2. Pick your hairstyle (Human and Vampire)
 3. Changing the hair colour *(optional)*
