@@ -175,7 +175,8 @@ This is what the human entry looks like:
                 "GauntletIndex": 255,
                 "Mesh": "/Game/_Dawnwalker/Characters/Humans/Hair/Haircuts/HMFACE_Coen_Haircuts_A/CA_HMFACE_Coen_Haircuts_A.CA_HMFACE_Coen_Haircuts_A",
                 "OverrideMaterials": [
-                    "/Game/_Dawnwalker/Characters/Humans/Hair/Haircuts/HMFACE_Coen_Haircuts_A/Materials/MI_HMFACE_Coen_Haircuts_A_S0_v2.MI_HMFACE_Coen_Haircuts_A_S0_v2" // <-- if you want a different hair colour swap this to one from below. Requires zzz_P4_UniqueColours pak mod in your ~mods folder.
+                    "/Game/_Dawnwalker/Characters/Humans/Hair/Haircuts/HMFACE_Coen_Haircuts_A/Materials/MI_HMFACE_Coen_Haircuts_A_S0_v2.MI_HMFACE_Coen_Haircuts_A_S0_v2" 
+// <-- if you want a different hair colour swap this to one from below. Requires zzz_P4_UniqueColours pak mod in your ~mods folder.
                 ]
             }
         }
