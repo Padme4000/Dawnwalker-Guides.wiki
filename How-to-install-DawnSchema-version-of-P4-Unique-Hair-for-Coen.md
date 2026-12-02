@@ -2,11 +2,11 @@
 
 The mod can be found [here](https://www.nexusmods.com/thebloodofdawnwalker/mods/442).
 
-1. Installing the files
-2. Pick your hairstyle (Human and Vampire)
-3. Changing the hair colour *(optional)*
-4. Changing the eyebrow and scalp colour *(optional)*
-5. Compatibility and modder slots
+1. [Installing the files](https://github.com/Padme4000/Dawnwalker-Guides/wiki/How-to-install-DawnSchema-version-of-P4-Unique-Hair-for-Coen#1-installing-the-files)
+2. [Pick your hairstyle (Human and Vampire)](https://github.com/Padme4000/Dawnwalker-Guides/wiki/How-to-install-DawnSchema-version-of-P4-Unique-Hair-for-Coen#2-pick-your-hairstyle-human-and-vampire)
+3. [Changing the hair colour *(optional)*](https://github.com/Padme4000/Dawnwalker-Guides/wiki/How-to-install-DawnSchema-version-of-P4-Unique-Hair-for-Coen#3-changing-the-hair-colour-optional)
+4. [Changing the eyebrow and scalp colour *(optional)*](https://github.com/Padme4000/Dawnwalker-Guides/wiki/How-to-install-DawnSchema-version-of-P4-Unique-Hair-for-Coen#4-changing-the-scalp-and-eyebrow-colours-optional)
+5. [Compatibility and modder slots](https://github.com/Padme4000/Dawnwalker-Guides/wiki/How-to-install-DawnSchema-version-of-P4-Unique-Hair-for-Coen#5-compatibility)
 
 Everything after Steps 1 and 2 is entirely optional. If you want Coen to have his vanilla hair colour you only need steps 1 and 2.
 
